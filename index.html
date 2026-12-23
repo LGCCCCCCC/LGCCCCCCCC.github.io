@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人简历</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: #f5f7fa;
+      color: #1f2937;
+    }
+
+    .page {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 9px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: #1f2937;
+      border: 1px solid #d1d5db;
+    }
+
+    .btn-secondary:hover {
+      background: #f3f4f6;
+    }
+
+    .viewer-wrap {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 80vh;
+      min-height: 600px;
+      border: none;
+      background: #fff;
+    }
+
+    .fallback {
+      padding: 16px;
+      font-size: 14px;
+      color: #6b7280;
+      border-top: 1px solid #e5e7eb;
+      background: #fafafa;
+    }
+
+    .fallback a {
+      color: #2563eb;
+    }
+
+    @media (max-width: 640px) {
+      iframe {
+        height: 70vh;
+        min-height: 480px;
+      }
+
+      .header h1 {
+        font-size: 18px;
+      }
+
+      .btn {
+        padding: 8px 12px;
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="header">
+      <h1>个人简历</h1>
+      <div class="actions">
+        <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">
+          新窗口打开
+        </a>
+        <a class="btn btn-secondary" href="resume.pdf" download="个人简历.pdf">
+          下载 PDF
+        </a>
+      </div>
+    </div>
+
+    <div class="viewer-wrap">
+      <iframe src="resume.pdf" title="个人简历 PDF 预览"></iframe>
+      <div class="fallback">
+        如果上方无法显示 PDF，请直接
+        <a href="resume.pdf" target="_blank" rel="noopener">点击这里打开</a>
+        或
+        <a href="resume.pdf" download="个人简历.pdf">下载简历</a>。
+      </div>
+    </div>
+  </main>
+</body>
+</html>
