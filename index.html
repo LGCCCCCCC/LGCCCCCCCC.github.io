@@ -1,147 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>个人简历</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      background: #f5f7fa;
-      color: #1f2937;
-    }
-
-    .page {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
-
-    .header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .header h1 {
-      margin: 0;
-      font-size: 22px;
-      font-weight: 600;
-    }
-
-    .actions {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 9px 16px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-      transition: 0.2s ease;
-    }
-
-    .btn-primary {
-      background: #2563eb;
-      color: #fff;
-    }
-
-    .btn-primary:hover {
-      background: #1d4ed8;
-    }
-
-    .btn-secondary {
-      background: #fff;
-      color: #1f2937;
-      border: 1px solid #d1d5db;
-    }
-
-    .btn-secondary:hover {
-      background: #f3f4f6;
-    }
-
-    .viewer-wrap {
-      background: #fff;
-      border: 1px solid #e5e7eb;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
-    }
-
-    iframe {
-      display: block;
-      width: 100%;
-      height: 80vh;
-      min-height: 600px;
-      border: none;
-      background: #fff;
-    }
-
-    .fallback {
-      padding: 16px;
-      font-size: 14px;
-      color: #6b7280;
-      border-top: 1px solid #e5e7eb;
-      background: #fafafa;
-    }
-
-    .fallback a {
-      color: #2563eb;
-    }
-
-    @media (max-width: 640px) {
-      iframe {
-        height: 70vh;
-        min-height: 480px;
-      }
-
-      .header h1 {
-        font-size: 18px;
-      }
-
-      .btn {
-        padding: 8px 12px;
-        font-size: 13px;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>李冠成 Guancheng Li · 哈尔滨工业大学</title>
+  <meta name="description" content="李冠成，哈尔滨工业大学人工智能专业本科生，HIT-SCIR 实习生。关注 AI Safety、多模态、RSI。">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <main class="page">
-    <div class="header">
-      <h1>个人简历</h1>
-      <div class="actions">
-        <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">
-          新窗口打开
-        </a>
-        <a class="btn btn-secondary" href="resume.pdf" download="个人简历.pdf">
-          下载 PDF
-        </a>
-      </div>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 8.5 6.4L20.5 6"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.15c-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.12-3.05 0 0 .96-.31 3.16 1.18a10.94 10.94 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.73.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm8 0v6h6M8 12h8m-8 4h6"/></symbol>
+    <symbol id="cup" viewBox="0 0 24 24"><path d="M6.5 3h11v6c0 9-11 9-11 0ZM6 5H2v2q0 5 5 5m11-7h4v2q0 5-5 5m-5 4v5m-5 0h10"/></symbol>
+    <symbol id="school" viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6ZM5 12v5q7 5 14 0v-5m3-2v7"/></symbol>
+    <symbol id="work" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 11q10 4 20 0m-10 1v3"/></symbol>
+  </svg>
+  <a class="skip" href="#about">跳到正文</a>
+  <header>
+    <div class="container bar">
+      <a class="logo" href="#top" aria-label="李冠成，返回首页"><img src="assets/wordmark.png" width="99" height="35" alt="李冠成"></a>
+      <nav aria-label="主导航" id="navigation">
+        <a href="#about" aria-current="location">关于我</a>
+        <a href="#research">科研成果</a>
+        <a href="#projects">项目经历</a>
+        <a href="#experience">教育与实习</a>
+        <a href="#honors">荣誉奖项</a>
+      </nav>
+      <a class="button primary" href="resume.pdf" download="李冠成-个人简历.pdf"><svg aria-hidden="true"><use href="#download"/></svg>下载简历</a>
+      <button class="menu" aria-label="导航菜单" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span><span></span></button>
     </div>
-
-    <div class="viewer-wrap">
-      <iframe src="resume.pdf" title="个人简历 PDF 预览"></iframe>
-      <div class="fallback">
-        如果上方无法显示 PDF，请直接
-        <a href="resume.pdf" target="_blank" rel="noopener">点击这里打开</a>
-        或
-        <a href="resume.pdf" download="个人简历.pdf">下载简历</a>。
+  </header>
+  <main>
+    <section id="about" aria-label="关于我">
+      <img class="campus" src="assets/campus.webp" width="1428" height="727" alt="" fetchpriority="high">
+      <div class="container intro">
+        <div class="identity">
+          <img class="portrait" src="assets/guancheng.png" width="116" height="116" alt="李冠成的照片">
+          <h1>李冠成 <span lang="en">Guancheng Li</span></h1>
+        </div>
+        <p>我是<a href="https://www.hit.edu.cn/" target="_blank" rel="noopener">哈尔滨工业大学</a>人工智能专业的大四学生。<br>目前在 <a href="https://ir.hit.edu.cn/" target="_blank" rel="noopener">HIT-SCIR</a> 实习，已保研至该中心。<br>我关注 <strong lang="en">AI Safety</strong>、<strong>多模态</strong>、<strong lang="en">RSI</strong>。</p>
+        <div class="contact">
+          <a class="button" href="mailto:gc414196@outlook.com"><svg aria-hidden="true"><use href="#mail"/></svg>gc414196@outlook.com</a>
+          <a class="button" href="https://github.com/LGCCCCCCC" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<span class="print"> / LGCCCCCCC</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="print" href="https://lgccccccc.github.io/LGCCCCCCCC.github.io/">个人主页 ↗</a>
+        </div>
       </div>
+    </section>
+    <div class="container sections">
+      <section id="research" aria-labelledby="papers-title">
+        <h2 id="papers-title">科研成果 <span lang="en">Publications</span></h2>
+        <article class="paper">
+          <img src="assets/safety.svg" width="220" height="136" alt="">
+          <div>
+            <div class="meta"><span class="venue">arXiv 2026</span><span>第三作者</span></div>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2611.25793" target="_blank" rel="noopener">When Safety Rationales Hallucinate: Diagnosing and Grounding Multimodal Safety Guards</a></h3>
+            <p>分析多模态安全模型为何会给出缺乏依据的解释，探索如何借助视觉工具减少幻觉。</p>
+            <div class="links"><a href="https://arxiv.org/pdf/2611.25793" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#file"/></svg>论文 PDF<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper">
+          <img src="assets/epibench.svg" width="220" height="136" alt="">
+          <div>
+            <div class="meta"><span class="venue eccv">ECCV 2026</span><span>共同作者</span></div>
+            <h3 lang="en"><a href="https://link.springer.com/chapter/10.1007/978-3-032-36846-1_14" target="_blank" rel="noopener">EpiBench: Benchmarking Multi-turn Research Workflows for Multimodal Agents</a></h3>
+            <p>用多轮科研任务评测智能体检索文献、解读图表和整合多篇论文证据的能力。</p>
+            <div class="links">
+              <a href="https://arxiv.org/pdf/2604.05557" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#file"/></svg>论文 PDF<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a href="https://github.com/RetroDnix/EPIBench" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>代码<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </section>
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">项目经历 <span lang="en">Projects</span></h2>
+        <div class="project-list">
+          <article class="project">
+            <img src="assets/learnpilot.svg" width="72" height="72" alt="" loading="lazy">
+            <h3>LearnPilot</h3>
+            <h4>多智能体个性化助学平台</h4>
+            <p>独立开发 Web 和 Android 版学习平台。多个智能体利用 PageIndex 的无向量检索功能查找课程资料，通过苏格拉底式提问、解题辅导和视频分析帮助学生理解知识点。</p>
+            <p class="award-note"><svg aria-hidden="true"><use href="#cup"/></svg>全国大学生软件创新大赛国家三等奖</p>
+            <ul class="tags" aria-label="技术栈"><li>PageIndex</li><li>Next.js</li><li>FastAPI</li><li>Capacitor</li></ul>
+          </article>
+          <article class="project">
+            <img src="assets/alignment.svg" width="72" height="72" alt="" loading="lazy">
+            <h3>LLaMA-Factory</h3>
+            <h4>大语言模型 DPO 偏好对齐</h4>
+            <p>在消费级硬件上结合 LoRA 和量化训练，独立完成 Qwen2.5-0.5B-Instruct 的监督微调和直接偏好优化。对齐后的模型在复杂推理中更严谨，也能更好地遵循系统指令。</p>
+            <ul class="tags" aria-label="技术栈"><li>Qwen2.5</li><li>LoRA</li><li>SFT</li><li>DPO</li></ul>
+          </article>
+        </div>
+      </section>
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">教育与实习 <span lang="en">Education &amp; Experience</span></h2>
+        <article class="entry">
+          <svg aria-hidden="true"><use href="#school"/></svg>
+          <div>
+            <h3>哈尔滨工业大学 <span>人工智能 · 本科</span></h3>
+            <p>四次获得人民奖学金，获评校级优秀学生。</p>
+          </div>
+          <time datetime="2023-09">2023.09 至今</time>
+        </article>
+        <article class="entry">
+          <svg aria-hidden="true"><use href="#work"/></svg>
+          <div>
+            <h3><a href="https://ir.hit.edu.cn/" target="_blank" rel="noopener">HIT-SCIR<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a> <span>实习生</span></h3>
+            <p>在哈尔滨工业大学社会计算与信息检索研究中心实习，已保研至该中心。</p>
+          </div>
+          <time datetime="2025-11">2025.11 至今</time>
+        </article>
+      </section>
+      <section id="honors" aria-labelledby="honors-title">
+        <h2 id="honors-title">荣誉奖项 <span lang="en">Honors &amp; Awards</span></h2>
+        <ul class="honors">
+          <li><b>国家二等奖</b><span>第十九届全国大学生信息安全竞赛作品赛</span><small>队长</small></li>
+          <li><b>国家三等奖</b><span>第十九届全国大学生软件创新大赛</span><small>队长</small></li>
+          <li><b>银牌</b><span>第二十届黑龙江省大学生程序设计竞赛</span><small>队长</small></li>
+          <li><b>铜牌</b><span>第十九届中国大学生程序设计竞赛全国邀请赛（东北）</span><small>队长</small></li>
+          <li><b>省一等奖</b><span>全国大学生数学建模竞赛</span><small>队长</small></li>
+          <li><b>省一等奖</b><span>第十六届蓝桥杯</span><small>个人</small></li>
+        </ul>
+      </section>
     </div>
   </main>
+  <footer><div class="container"><span>© 2026 李冠成 · Guancheng Li</span><a href="#top">返回顶部 ↑</a></div></footer>
 </body>
 </html>
